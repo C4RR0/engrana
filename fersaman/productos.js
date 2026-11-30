@@ -344,5 +344,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["coche","Adhesivo en spray","",null,"w117"],
 ["coche","Espuma súper limpiadora","",null,"w118"],
 ["coche","Imprimación spray","",null,"w119"],
-["coche","Alcohol isopropilico","",null,"w120"]
+["coche","Alcohol isopropilico","",null,"w120"],
+["coche","Quita grafiti","",null,"w121"]
 ];
