@@ -341,5 +341,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["coche","Limpia contactos","",null,"w114"],
 ["coche","Spray para limpiar y refrigerar","",null,"w115"],
 ["coche","Grasa blanca de litio","",null,"w116"],
-["coche","Adhesivo en spray","",null,"w117"]
+["coche","Adhesivo en spray","",null,"w117"],
+["coche","Espuma súper limpiadora","",null,"w118"]
 ];
