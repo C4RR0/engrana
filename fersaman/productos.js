@@ -354,5 +354,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["electrica","Pulverizador de batería 20 V","",null,"w127"],
 ["electrica","Amoladora de batería 20 V","",null,"w128"],
 ["electrica","Destornillador batería 4V","",null,"w129"],
-["herramienta","Juego herramientas maleta 38piezas","",null,"w130"]
+["herramienta","Juego herramientas maleta 38piezas","",null,"w130"],
+["electrica","Kit de batería 20V +cargador","",null,"w131"]
 ];
