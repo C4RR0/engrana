@@ -345,5 +345,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["coche","Espuma súper limpiadora","",null,"w118"],
 ["coche","Imprimación spray","",null,"w119"],
 ["coche","Alcohol isopropilico","",null,"w120"],
-["coche","Quita grafiti","",null,"w121"]
+["coche","Quita grafiti","",null,"w121"],
+["coche","Detector de fugas","",null,"w122"]
 ];
