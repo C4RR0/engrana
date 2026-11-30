@@ -361,5 +361,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["tornilleria","Bombillo medio serreta","",null,"w134"],
 ["tornilleria","Bombillo viro 27-27","",null,"w135"],
 ["tornilleria","Bombillos serreta diferente medidas","",null,"w136"],
-["tornilleria","Bombillo viro 40-27","",null,"w137"]
+["tornilleria","Bombillo viro 40-27","",null,"w137"],
+["tornilleria","Cerradura vitrina","",null,"w138"]
 ];
