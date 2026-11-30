@@ -339,5 +339,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["bricolaje","Bisagra de cazoleta 26 /35","",null,"w112"],
 ["coche","Spray antideslizante","",null,"w113"],
 ["coche","Limpia contactos","",null,"w114"],
-["coche","Spray para limpiar y refrigerar","",null,"w115"]
+["coche","Spray para limpiar y refrigerar","",null,"w115"],
+["coche","Grasa blanca de litio","",null,"w116"]
 ];
