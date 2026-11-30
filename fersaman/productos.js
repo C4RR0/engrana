@@ -340,5 +340,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["coche","Spray antideslizante","",null,"w113"],
 ["coche","Limpia contactos","",null,"w114"],
 ["coche","Spray para limpiar y refrigerar","",null,"w115"],
-["coche","Grasa blanca de litio","",null,"w116"]
+["coche","Grasa blanca de litio","",null,"w116"],
+["coche","Adhesivo en spray","",null,"w117"]
 ];
