@@ -359,5 +359,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["electrica","Sierra sable 900 W","",null,"w132"],
 ["electrica","Amoladora 710W BLACK DECKER","",null,"w133"],
 ["tornilleria","Bombillo medio serreta","",null,"w134"],
-["tornilleria","Bombillo viro 27-27","",null,"w135"]
+["tornilleria","Bombillo viro 27-27","",null,"w135"],
+["tornilleria","Bombillos serreta diferente medidas","",null,"w136"]
 ];
