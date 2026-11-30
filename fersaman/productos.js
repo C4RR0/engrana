@@ -350,5 +350,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["electro","Jarra filtradora +3 filtros Laica","",null,"w123"],
 ["electrica","Recortabordes 250W","",null,"w124"],
 ["electrica","Sierra de calar de Batería 20V","",null,"w125"],
-["electrica","Mini motosierra de Batería 20V","",null,"w126"]
+["electrica","Mini motosierra de Batería 20V","",null,"w126"],
+["electrica","Pulverizador de batería 20 V","",null,"w127"]
 ];
