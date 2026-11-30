@@ -343,5 +343,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["coche","Grasa blanca de litio","",null,"w116"],
 ["coche","Adhesivo en spray","",null,"w117"],
 ["coche","Espuma súper limpiadora","",null,"w118"],
-["coche","Imprimación spray","",null,"w119"]
+["coche","Imprimación spray","",null,"w119"],
+["coche","Alcohol isopropilico","",null,"w120"]
 ];
