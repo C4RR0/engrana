@@ -346,5 +346,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["coche","Imprimación spray","",null,"w119"],
 ["coche","Alcohol isopropilico","",null,"w120"],
 ["coche","Quita grafiti","",null,"w121"],
-["coche","Detector de fugas","",null,"w122"]
+["coche","Detector de fugas","",null,"w122"],
+["electro","Jarra filtradora +3 filtros Laica","",null,"w123"]
 ];
