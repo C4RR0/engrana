@@ -338,5 +338,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["electro","Batidora jarra cristal 1,5 ltr. 1000W","",null,"w111"],
 ["bricolaje","Bisagra de cazoleta 26 /35","",null,"w112"],
 ["coche","Spray antideslizante","",null,"w113"],
-["coche","Limpia contactos","",null,"w114"]
+["coche","Limpia contactos","",null,"w114"],
+["coche","Spray para limpiar y refrigerar","",null,"w115"]
 ];
