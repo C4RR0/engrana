@@ -358,5 +358,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["electrica","Kit de batería 20V +cargador","",null,"w131"],
 ["electrica","Sierra sable 900 W","",null,"w132"],
 ["electrica","Amoladora 710W BLACK DECKER","",null,"w133"],
-["tornilleria","Bombillo medio serreta","",null,"w134"]
+["tornilleria","Bombillo medio serreta","",null,"w134"],
+["tornilleria","Bombillo viro 27-27","",null,"w135"]
 ];
