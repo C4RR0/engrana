@@ -349,5 +349,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["coche","Detector de fugas","",null,"w122"],
 ["electro","Jarra filtradora +3 filtros Laica","",null,"w123"],
 ["electrica","Recortabordes 250W","",null,"w124"],
-["electrica","Sierra de calar de Batería 20V","",null,"w125"]
+["electrica","Sierra de calar de Batería 20V","",null,"w125"],
+["electrica","Mini motosierra de Batería 20V","",null,"w126"]
 ];
