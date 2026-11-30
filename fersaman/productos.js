@@ -352,5 +352,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["electrica","Sierra de calar de Batería 20V","",null,"w125"],
 ["electrica","Mini motosierra de Batería 20V","",null,"w126"],
 ["electrica","Pulverizador de batería 20 V","",null,"w127"],
-["electrica","Amoladora de batería 20 V","",null,"w128"]
+["electrica","Amoladora de batería 20 V","",null,"w128"],
+["electrica","Destornillador batería 4V","",null,"w129"]
 ];
