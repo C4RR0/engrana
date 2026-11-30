@@ -14,7 +14,7 @@ window.FERSAMAN_PRODUCTOS = [
 ["estufas","Espuma limpiacristales","Para cristales de estufas, hornos y cocinas.",null,40],
 ["estufas","Kit de cordón y pegamento","Para reparar juntas a altas temperaturas.",null,43],
 ["tornilleria","Candados","Gran variedad: latón, acero, arco largo y de combinación.",null,0],
-["tornilleria","Bombines de seguridad","Varias medidas, con llaves.",null,8],
+["tornilleria","Bombillos de seguridad","Varias medidas, con llaves.",null,8],
 ["tornilleria","Cerraduras de encastrar","Varios modelos y tamaños.",null,44],
 ["tornilleria","Candado espiral para bicicleta","Varios tipos y largos.",null,10],
 ["tornilleria","Patas para somier","Varios tamaños.",null,63],
