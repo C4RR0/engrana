@@ -356,5 +356,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["electrica","Destornillador batería 4V","",null,"w129"],
 ["herramienta","Juego herramientas maleta 38piezas","",null,"w130"],
 ["electrica","Kit de batería 20V +cargador","",null,"w131"],
-["electrica","Sierra sable 900 W","",null,"w132"]
+["electrica","Sierra sable 900 W","",null,"w132"],
+["electrica","Amoladora 710W BLACK DECKER","",null,"w133"]
 ];
