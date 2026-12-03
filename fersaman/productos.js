@@ -367,5 +367,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["herramienta","Juego destornillador 10pzas.","",8.92,"w140"],
 ["senales","Señales","",null,"w141"],
 ["senales","Señales","",null,"w142"],
-["hogar","Bolsa agua caliente","",null,"w143"]
+["hogar","Bolsa agua caliente","",null,"w143"],
+["fontaneria","Atomizador","",null,"w144"]
 ];
