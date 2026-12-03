@@ -366,5 +366,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["vestuario","Chaqueta polar","",16.65,"w139"],
 ["herramienta","Juego destornillador 10pzas.","",8.92,"w140"],
 ["senales","Señales","",null,"w141"],
-["senales","Señales","",null,"w142"]
+["senales","Señales","",null,"w142"],
+["hogar","Bolsa agua caliente","",null,"w143"]
 ];
