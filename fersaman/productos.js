@@ -363,5 +363,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["tornilleria","Bombillos serreta diferente medidas","",null,"w136"],
 ["tornilleria","Bombillo viro 40-27","",null,"w137"],
 ["tornilleria","Cerradura vitrina","",null,"w138"],
-["vestuario","Chaqueta polar","",16.65,"w139"]
+["vestuario","Chaqueta polar","",16.65,"w139"],
+["herramienta","Juego destornillador 10pzas.","",8.92,"w140"]
 ];
