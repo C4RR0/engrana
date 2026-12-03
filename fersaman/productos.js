@@ -365,5 +365,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["tornilleria","Cerradura vitrina","",null,"w138"],
 ["vestuario","Chaqueta polar","",16.65,"w139"],
 ["herramienta","Juego destornillador 10pzas.","",8.92,"w140"],
-["senales","Señales","",null,"w141"]
+["senales","Señales","",null,"w141"],
+["senales","Señales","",null,"w142"]
 ];
