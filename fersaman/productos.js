@@ -384,5 +384,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["electricidad","Almohada electrica","",null,"w157"],
 ["electricidad","Lámpara led vela","",null,"w158"],
 ["electricidad","Lámpara led esférica E-14","",null,"w159"],
-["electricidad","Lámpara led esférica E-27","",null,"w160"]
+["electricidad","Lámpara led esférica E-27","",null,"w160"],
+["electricidad","Lámpara led Standar 10-12-16-20-24 W","",null,"w161"]
 ];
