@@ -390,5 +390,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["electricidad","Lámpara led GU10","",null,"w163"],
 ["electricidad","Lampara G9","",null,"w164"],
 ["electricidad","Proyector solar","",null,"w165"],
-["jardin","Seto artificial","",null,"w166"]
+["jardin","Seto artificial","",null,"w166"],
+["jardin","Malla antihierbas","",null,"w167"]
 ];
