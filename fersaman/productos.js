@@ -382,5 +382,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["hogar","Encendedor barbacoa","",null,"w155"],
 ["electricidad","Calientapiés eléctrico 100W","",null,"w156"],
 ["electricidad","Almohada electrica","",null,"w157"],
-["electricidad","Lámpara led vela","",null,"w158"]
+["electricidad","Lámpara led vela","",null,"w158"],
+["electricidad","Lámpara led esférica E-14","",null,"w159"]
 ];
