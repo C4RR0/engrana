@@ -396,5 +396,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["jardin","Manguera flexolátex 5/8-3/4-1”","",null,"w169"],
 ["jardin","Manguera extensible","",null,"w170"],
 ["jardin","Aspersor superficie","",null,"w171"],
-["jardin","Adaptador doble","",null,"w172"]
+["jardin","Adaptador doble","",null,"w172"],
+["jardin","Lanza riego","",null,"w173"]
 ];
