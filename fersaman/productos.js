@@ -379,5 +379,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["hogar","Parrillas","",null,"w152"],
 ["hogar","Trípode o soporte de paelleros","",null,"w153"],
 ["hogar","Paelleros o quemadores de gas","",null,"w154"],
-["hogar","Encendedor barbacoa","",null,"w155"]
+["hogar","Encendedor barbacoa","",null,"w155"],
+["electricidad","Calientapiés eléctrico 100W","",null,"w156"]
 ];
