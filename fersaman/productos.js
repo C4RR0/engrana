@@ -399,5 +399,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["jardin","Adaptador doble","",null,"w172"],
 ["jardin","Lanza riego","",null,"w173"],
 ["jardin","Adaptador grifo","",null,"w174"],
-["jardin","Conector rápido 5/8-3/4-1”","",null,"w175"]
+["jardin","Conector rápido 5/8-3/4-1”","",null,"w175"],
+["jardin","Adaptado rápido mangueras extensibles","",null,"w176"]
 ];
