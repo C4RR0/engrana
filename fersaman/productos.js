@@ -369,5 +369,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["senales","Señales","",null,"w142"],
 ["hogar","Bolsa agua caliente","",null,"w143"],
 ["fontaneria","Atomizador","",null,"w144"],
-["hogar","Fiambrera inox","",null,"w145"]
+["hogar","Fiambrera inox","",null,"w145"],
+["hogar","Nevera rígida","",null,"w146"]
 ];
