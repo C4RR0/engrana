@@ -371,5 +371,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["fontaneria","Atomizador","",null,"w144"],
 ["hogar","Fiambrera inox","",null,"w145"],
 ["hogar","Nevera rígida","",null,"w146"],
-["hogar","Termos líquidos","",null,"w147"]
+["hogar","Termos líquidos","",null,"w147"],
+["hogar","Cascanueces","",null,"w148"]
 ];
