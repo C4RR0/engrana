@@ -376,5 +376,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["hogar","Mandolina","",null,"w149"],
 ["hogar","Rallador 4 caras","",null,"w150"],
 ["hogar","Rallador 4 caras","",null,"w151"],
-["hogar","Parrillas","",null,"w152"]
+["hogar","Parrillas","",null,"w152"],
+["hogar","Trípode o soporte de paelleros","",null,"w153"]
 ];
