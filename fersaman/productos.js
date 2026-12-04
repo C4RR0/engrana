@@ -373,5 +373,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["hogar","Nevera rígida","",null,"w146"],
 ["hogar","Termos líquidos","",null,"w147"],
 ["hogar","Cascanueces","",null,"w148"],
-["hogar","Mandolina","",null,"w149"]
+["hogar","Mandolina","",null,"w149"],
+["hogar","Rallador 4 caras","",null,"w150"]
 ];
