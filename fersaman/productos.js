@@ -381,5 +381,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["hogar","Paelleros o quemadores de gas","",null,"w154"],
 ["hogar","Encendedor barbacoa","",null,"w155"],
 ["electricidad","Calientapiés eléctrico 100W","",null,"w156"],
-["electricidad","Almohada electrica","",null,"w157"]
+["electricidad","Almohada electrica","",null,"w157"],
+["electricidad","Lámpara led vela","",null,"w158"]
 ];
