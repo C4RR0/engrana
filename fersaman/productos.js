@@ -392,5 +392,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["electricidad","Proyector solar","",null,"w165"],
 ["jardin","Seto artificial","",null,"w166"],
 ["jardin","Malla antihierbas","",null,"w167"],
-["jardin","Malla plástica","",null,"w168"]
+["jardin","Malla plástica","",null,"w168"],
+["jardin","Manguera flexolátex 5/8-3/4-1”","",null,"w169"]
 ];
