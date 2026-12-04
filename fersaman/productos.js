@@ -388,5 +388,6 @@ window.FERSAMAN_PRODUCTOS = [
 ["electricidad","Lámpara led Standar 10-12-16-20-24 W","",null,"w161"],
 ["electricidad","Lámpara led","",null,"w162"],
 ["electricidad","Lámpara led GU10","",null,"w163"],
-["electricidad","Lampara G9","",null,"w164"]
+["electricidad","Lampara G9","",null,"w164"],
+["electricidad","Proyector solar","",null,"w165"]
 ];
